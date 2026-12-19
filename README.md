@@ -1,7 +1,7 @@
 # Predicting VOO's Daily Close with Technical Indicators, Bond Rates and Three Time-Series Models
 
 **Data Bootcamp Final Project, NYU Stern (Fall 2026)**
-Team: Veiom Guptaa, Thomas Wong
+Team: Veiom Guptaa, Thomas Wong, Soham Saha
 
 ## Repository
 
